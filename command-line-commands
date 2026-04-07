@@ -9,12 +9,6 @@ start:
 
     install with npm and start now? yes
 
-run project:
-    npm run dev
-
-start components:
-    rafce + enter shortcut to creating components
-
 App.jsx:
     empty app.jsx between the fragments
     
@@ -28,5 +22,13 @@ index.css:
     delete the media query at the bottom of root:
 
     delete everything below root rules
+    
+run project:
+    npm run dev
+
+start components:
+    rafce + enter shortcut to creating components
+
+
 
 
