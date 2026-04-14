@@ -4,11 +4,11 @@ const ArticleList = ({articles}) => {
   return (
     <>
         <h2>Travel Locations</h2>
-        {articles.map((article) => (
-            <div key={article.id}>
-                <Article article={article} />
-            </div>
-        ))}
+        <div className="article-list">
+            {articles.map((article) => (
+                <Article key={article.id} article={article} />
+            ))}
+        </div>
     </>
   )
 }

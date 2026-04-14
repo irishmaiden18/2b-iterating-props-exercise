@@ -30,14 +30,11 @@ function App() {
   ]
 
   return (
-    <>
+    <div className="App">
       <h1>Iterating Props Exercise</h1>
       <ArticleList articles={articles} />
-    </>
+    </div>
   )
 }
 
 export default App
-
-//2:55pm
-// data in app.jsx
